@@ -1,0 +1,8 @@
+{
+  "trials": 18,
+  "max_abs_entropy_diff_exact_vs_mps_uncapped_bits": 3.552713678800501e-15,
+  "max_abs_entropy_diff_exact_vs_stabilizer_bits": 4.440892098500626e-16,
+  "max_total_discard_uncapped_mps": 8.620763754217309e-31,
+  "max_total_discard_mps_cap16_at_L8": 8.620763754217309e-31,
+  "config_note": "L=8 with bond cap 16 is exact because the largest half-chain Schmidt rank is 16"
+}

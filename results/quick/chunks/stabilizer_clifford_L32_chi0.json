@@ -1,0 +1,38 @@
+{
+ "0.000": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 15.0
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 12.0
+  }
+ ],
+ "0.150": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 1.0
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 4.0
+  }
+ ],
+ "0.300": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 0.0
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 0.0
+  }
+ ]
+}

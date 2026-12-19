@@ -1,0 +1,2564 @@
+{
+ "0.000": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 4.776946800177621,
+   "central_discard": 0.06372230636507921,
+   "total_discard": 6.241836395937773,
+   "max_bond": 32
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 4.774333177218576,
+   "central_discard": 0.06152118023234938,
+   "total_discard": 6.974304686604758,
+   "max_bond": 32
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": 4.816922987172541,
+   "central_discard": 0.07559320373684113,
+   "total_discard": 5.946684853421895,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 4.9170766244120445,
+   "central_discard": 0.08908719964424602,
+   "total_discard": 6.126075434856767,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 4.884294063303143,
+   "central_discard": 0.0505291708483185,
+   "total_discard": 6.430746514985991,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 4.834396926803166,
+   "central_discard": 0.05343678838329644,
+   "total_discard": 5.491414688331463,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 4.885521461629322,
+   "central_discard": 0.06592801030749065,
+   "total_discard": 6.722476996323477,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 4.675544154012776,
+   "central_discard": 0.09535263411579432,
+   "total_discard": 5.706526699214665,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 4.7818656431701045,
+   "central_discard": 0.02515844382700813,
+   "total_discard": 6.941654542736947,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 4.794384996551511,
+   "central_discard": 0.06439170163423573,
+   "total_discard": 6.729483186467025,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 4.844082068999724,
+   "central_discard": 0.045262910221347485,
+   "total_discard": 5.449341325932497,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 4.821315715128748,
+   "central_discard": 0.08591714340969742,
+   "total_discard": 7.1407833929797775,
+   "max_bond": 32
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": 4.885534268841353,
+   "central_discard": 0.0782865301755879,
+   "total_discard": 6.125035908224622,
+   "max_bond": 32
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 4.852178313600543,
+   "central_discard": 0.04091091031078335,
+   "total_discard": 5.506719787361939,
+   "max_bond": 32
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": 4.829885578484255,
+   "central_discard": 0.0876493620647745,
+   "total_discard": 5.861629765542917,
+   "max_bond": 32
+  }
+ ],
+ "0.025": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 4.909991236782408,
+   "central_discard": 0.03172059914964693,
+   "total_discard": 2.0029912631198896,
+   "max_bond": 32
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 4.655151196690894,
+   "central_discard": 1.9100288234255483e-30,
+   "total_discard": 2.3044309119219495,
+   "max_bond": 32
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": 4.405022177631953,
+   "central_discard": 0.045040303523151734,
+   "total_discard": 1.3467242754957405,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 4.915061498460979,
+   "central_discard": 0.0321921421717901,
+   "total_discard": 2.084832218236251,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 4.65714791991355,
+   "central_discard": 0.018602091519689515,
+   "total_discard": 2.4244172947066045,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 4.7932760669304875,
+   "central_discard": 0.029623631838019963,
+   "total_discard": 4.009204324791216,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 2.8939280403381176,
+   "central_discard": 0.02487615216743745,
+   "total_discard": 3.040973838631676,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 3.4786224783218582,
+   "central_discard": 0.04121429742085636,
+   "total_discard": 4.3677672253404785,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 4.6920994460743195,
+   "central_discard": 0.029737755281348886,
+   "total_discard": 2.485135918013072,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 4.643057109182619,
+   "central_discard": 0.052069686117749224,
+   "total_discard": 4.334031321078076,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 4.774491464040839,
+   "central_discard": 0.016057140595025363,
+   "total_discard": 2.786230591598612,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 4.0772292782591215,
+   "central_discard": 0.06571919468709639,
+   "total_discard": 4.90484042815792,
+   "max_bond": 32
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": 4.6352733817297676,
+   "central_discard": 0.022323563444498616,
+   "total_discard": 2.209125157845525,
+   "max_bond": 32
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 4.360731184325056,
+   "central_discard": 0.01704998147193983,
+   "total_discard": 1.9084981188203964,
+   "max_bond": 32
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": 4.816654896160269,
+   "central_discard": 0.03042177450738725,
+   "total_discard": 2.3323483920591532,
+   "max_bond": 32
+  }
+ ],
+ "0.050": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 3.0,
+   "central_discard": 1.694794649156005e-30,
+   "total_discard": 4.241286925228585e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 4.674811423763295,
+   "central_discard": 3.752726719450532e-30,
+   "total_discard": 0.9113531191987045,
+   "max_bond": 32
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": 4.685879643969861,
+   "central_discard": 7.235520253836311e-32,
+   "total_discard": 0.5756630867376239,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 5.0,
+   "central_discard": 3.327098157806888e-30,
+   "total_discard": 3.1422448500901634e-28,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 4.721343637116732,
+   "central_discard": 2.5971699084240504e-30,
+   "total_discard": 0.6501155688856636,
+   "max_bond": 32
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 4.0207109139053765,
+   "central_discard": 0.005740064438994613,
+   "total_discard": 1.4219526733144754,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 2.2676100765515104,
+   "central_discard": 5.172453751275958e-31,
+   "total_discard": 0.49999999999999933,
+   "max_bond": 16
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 3.5045324689737294,
+   "central_discard": 0.05427142219043373,
+   "total_discard": 1.990421344921293,
+   "max_bond": 32
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 4.801976606723505,
+   "central_discard": 0.013410824895528976,
+   "total_discard": 0.9762868783075543,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 3.812562580281556,
+   "central_discard": 0.010344850178467509,
+   "total_discard": 1.0371045441510207,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 3.710405558092274e-30,
+   "total_discard": 3.6250560196395183e-28,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 3.825585908499861,
+   "central_discard": 9.170257355427614e-31,
+   "total_discard": 0.9309371971977837,
+   "max_bond": 32
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": 4.0,
+   "central_discard": 1.4070679536020148e-30,
+   "total_discard": 4.6605600287212204e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 4.0,
+   "central_discard": 1.1024882677568311e-30,
+   "total_discard": 1.5747911343874581e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": 3.817530476478842,
+   "central_discard": 0.0477991112196775,
+   "total_discard": 1.2309883840441924,
+   "max_bond": 32
+  }
+ ],
+ "0.075": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 3.0,
+   "central_discard": 9.239567647943431e-31,
+   "total_discard": 3.02406055013997e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 1.9999999999999998,
+   "central_discard": 1.9937089160629103e-30,
+   "total_discard": 3.3970457013934454e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 1.2856726446954245e-30,
+   "total_discard": 4.727471051158913e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 3.0,
+   "central_discard": 2.5699323243582105e-30,
+   "total_discard": 3.031656646333531e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.9999999999999998,
+   "central_discard": 2.9749201768901145e-30,
+   "total_discard": 3.8106983439127927e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 3.9433017807708053,
+   "central_discard": 1.634781636734067e-30,
+   "total_discard": 0.4999999999999995,
+   "max_bond": 16
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 1.9999999999999998,
+   "central_discard": 8.070198156782482e-32,
+   "total_discard": 3.182708236671785e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 9.829328073279637e-31,
+   "total_discard": 2.240307319656624e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 3.0,
+   "central_discard": 1.8793355595605774e-31,
+   "total_discard": 2.0914908191134096e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 4.0,
+   "central_discard": 3.297466597363425e-32,
+   "total_discard": 1.9875893614820122e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 2.5451755672370235e-30,
+   "total_discard": 2.912577338085684e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 1.9518295854944582e-30,
+   "total_discard": 5.195794085832281e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 1.510911715279798e-30,
+   "total_discard": 3.3363065655226885e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 4.810261336419311e-31,
+   "total_discard": 2.172909416231655e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 4.371949260692217e-30,
+   "total_discard": 3.7518669143936964e-28,
+   "max_bond": 4
+  }
+ ],
+ "0.100": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 7.795143112592142e-31,
+   "total_discard": 1.5656613974231268e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 1.6686935550067884e-30,
+   "total_discard": 3.0022896867088484e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": 1.9999999999999998,
+   "central_discard": 3.5001707648163444e-31,
+   "total_discard": 2.6987793001840913e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 3.0,
+   "central_discard": 8.869179752333322e-31,
+   "total_discard": 3.0022580452048355e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 1.6860747254284848e-31,
+   "total_discard": 2.8684035082494367e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 4.0,
+   "central_discard": 2.4423429279920614e-30,
+   "total_discard": 3.1680965918373184e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 5.208272433868566e-31,
+   "total_discard": 2.552066183578705e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 5.733777565179303e-31,
+   "total_discard": 3.4909484196770626e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 5.0,
+   "central_discard": 1.5254378651648361e-30,
+   "total_discard": 1.9687841898960917e-28,
+   "max_bond": 32
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 2.874102486233743,
+   "central_discard": 3.368632702706839e-31,
+   "total_discard": 0.4999999999999989,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 2.3675613930184598e-30,
+   "total_discard": 2.1280242649340346e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 2.3344238058586785e-30,
+   "total_discard": 2.724753200911195e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 4.057738499635324e-31,
+   "total_discard": 2.7632744018379e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 3.8510992049732736e-31,
+   "total_discard": 2.0870130920023237e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 9.665033198198929e-31,
+   "total_discard": 3.415536662561799e-28,
+   "max_bond": 4
+  }
+ ],
+ "0.125": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 4.149125936945299e-31,
+   "total_discard": 1.5832420469952656e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 5.175995233667563e-31,
+   "total_discard": 1.8094162278701763e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": 1.9999999999999998,
+   "central_discard": 9.042313837350053e-31,
+   "total_discard": 1.434331638730988e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 3.0,
+   "central_discard": 7.592620676364633e-31,
+   "total_discard": 1.60977117281682e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 4.0,
+   "central_discard": 7.727770805040472e-32,
+   "total_discard": 1.7695262982334293e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 3.0,
+   "central_discard": 2.694143288665471e-31,
+   "total_discard": 2.436275633999519e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 1.9999999999999998,
+   "central_discard": 7.493759122577493e-31,
+   "total_discard": 1.6233302469989363e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.9999999999999998,
+   "central_discard": 6.841742900973476e-31,
+   "total_discard": 2.2463162197648007e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 4.438937054369657e-31,
+   "total_discard": 1.306021656034547e-28,
+   "max_bond": 16
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 3.0,
+   "central_discard": 1.2516477484448623e-31,
+   "total_discard": 1.687077732311582e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 2.0,
+   "central_discard": 7.514535610174557e-32,
+   "total_discard": 1.4467811054777868e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 2.726829474143748e-30,
+   "total_discard": 1.6988653605863583e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.3036352201009344e-30,
+   "total_discard": 3.000501631918321e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 4.304147121033582e-32,
+   "total_discard": 1.6074276355740492e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 9.524752047347261e-32,
+   "total_discard": 4.68215391107186e-28,
+   "max_bond": 2
+  }
+ ],
+ "0.150": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 2.0266072887764125e-31,
+   "total_discard": 1.031894634967092e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 2.0,
+   "central_discard": 5.386678524884169e-32,
+   "total_discard": 8.862446395855897e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 6.983063631621579e-32,
+   "total_discard": 1.2453084611268343e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 8.335119133526415e-31,
+   "total_discard": 2.70129278535156e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.9999999999999998,
+   "central_discard": 4.070710445006951e-32,
+   "total_discard": 1.5508251674774245e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 2.4081171144411196e-31,
+   "total_discard": 1.9355984982827163e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 3.494456310642373e-31,
+   "total_discard": 9.257430125809079e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 9.816059028026602e-31,
+   "total_discard": 1.5304512291183924e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 1.6404582387885842e-31,
+   "total_discard": 1.4092720802943384e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 3.325579846048217e-31,
+   "total_discard": 1.1180579154794663e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 2.0,
+   "central_discard": 7.854264737343529e-32,
+   "total_discard": 6.684736673235211e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 2.761089976313383e-30,
+   "total_discard": 2.021273205858819e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.036445374774412e-31,
+   "total_discard": 2.1869740947237624e-28,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 4.336401327219481e-31,
+   "total_discard": 7.912336993474907e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 1.7558444554612988e-31,
+   "total_discard": 5.672103371922911e-29,
+   "max_bond": 4
+  }
+ ],
+ "0.175": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 7.100537192438315e-31,
+   "total_discard": 8.5372261682243e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 7.260818635340529e-32,
+   "total_discard": 3.897698980105209e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 7.237592118290471e-32,
+   "total_discard": 1.8766984863962052e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 1.376495556294819e-32,
+   "total_discard": 9.858595030194298e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 3.0,
+   "central_discard": 1.1800437455601217e-31,
+   "total_discard": 6.990531908283999e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 6.529365206444558e-32,
+   "total_discard": 2.6759012430037763e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 1.2251400433453976e-31,
+   "total_discard": 1.203663712406013e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 6.201686204065136e-31,
+   "total_discard": 2.260835819923545e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 3.79004083059509e-32,
+   "total_discard": 6.685640094119514e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 9.392231290385035e-32,
+   "total_discard": 6.640795745416688e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 2.0,
+   "central_discard": 1.706677824583242e-30,
+   "total_discard": 9.298314237386666e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 2.0,
+   "central_discard": 1.032195826722636e-30,
+   "total_discard": 1.7072485325571022e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 6.6601568004700496e-31,
+   "total_discard": 1.0471768208241477e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 1.7001238830424203e-31,
+   "total_discard": 5.395476197664958e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 7.575941245322732e-32,
+   "total_discard": 5.463637484140641e-29,
+   "max_bond": 4
+  }
+ ],
+ "0.200": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 3.438476542812019e-31,
+   "total_discard": 7.427880780736761e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 6.573477976426311e-31,
+   "total_discard": 1.8037342301643552e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.7461727287373803e-31,
+   "total_discard": 5.036546423191051e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 1.9999999999999998,
+   "central_discard": 8.259508015436243e-32,
+   "total_discard": 1.1381422461449172e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 2.0,
+   "central_discard": 7.103391762881755e-32,
+   "total_discard": 6.772642328481824e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.9999999999999998,
+   "central_discard": 2.2564702684151766e-31,
+   "total_discard": 1.512188302189881e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 1.353391235211569e-32,
+   "total_discard": 5.144664623981706e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 7.759483874823532e-31,
+   "total_discard": 2.526855312307111e-28,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 2.914896422782908e-32,
+   "total_discard": 1.4311388661562988e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 1.9999999999999998,
+   "central_discard": 3.792860162581983e-31,
+   "total_discard": 9.853730125633055e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 3.0330773772783374e-31,
+   "total_discard": 4.916994685922671e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 7.872009413894797e-31,
+   "total_discard": 1.3133136270910184e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.0184577586836457e-32,
+   "total_discard": 5.55139324340774e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 2.2314218649564148e-30,
+   "total_discard": 1.2380285715443397e-28,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.1362251741601967e-31,
+   "total_discard": 4.915934795995235e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.225": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 8.456543963735495e-31,
+   "total_discard": 6.6351326991636e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 6.534579477223801e-31,
+   "total_discard": 8.765003317875356e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 7.342688665708415e-32,
+   "total_discard": 3.009033801962643e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 5.18927237593217e-32,
+   "total_discard": 7.072908088812301e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.9999999999999998,
+   "central_discard": 7.108931183306703e-31,
+   "total_discard": 9.999773823661253e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 0.9999999999999999,
+   "central_discard": 4.076069684551182e-31,
+   "total_discard": 5.282289370964714e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 1.9484771634063816e-32,
+   "total_discard": 1.1756353166669335e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.104690605752762e-31,
+   "total_discard": 7.66211386890053e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 0.9999999999999999,
+   "central_discard": 8.489660425820628e-31,
+   "total_discard": 6.134045461507902e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 1.9999999999999998,
+   "central_discard": 2.402694623086307e-31,
+   "total_discard": 2.7281127371487316e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 7.132603667794777e-32,
+   "total_discard": 5.284612701256795e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 1.2343393640676062e-31,
+   "total_discard": 8.218397191940261e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.101866805866458e-32,
+   "total_discard": 7.158606634950313e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.167827388128416e-31,
+   "total_discard": 7.698633958055595e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 6.377003332140845e-32,
+   "total_discard": 2.531734550642158e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.250": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 3.158059975990985e-32,
+   "total_discard": 1.3740108893416017e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 6.140490144170639e-32,
+   "total_discard": 3.429107622450323e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.3189917466358396e-32,
+   "total_discard": 2.0946168319997966e-28,
+   "max_bond": 8
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": 0.9999999999999999,
+   "central_discard": 3.0996663182677036e-31,
+   "total_discard": 8.318422951170377e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 8.235812095077525e-33,
+   "total_discard": 2.3561945082233609e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.225994742368326e-31,
+   "total_discard": 4.912290842446199e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 4.0682650551465513e-32,
+   "total_discard": 4.7228196913386476e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.4347247757206542e-30,
+   "total_discard": 6.474744653488606e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 7.32958712993555e-32,
+   "total_discard": 3.9161539247500244e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 2.228687845008357e-30,
+   "total_discard": 5.391740982882904e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 5.833884280997658e-32,
+   "total_discard": 3.7558937484934567e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 2.391624486357249e-31,
+   "total_discard": 3.996756320802103e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 6.748610086794281e-32,
+   "total_discard": 8.073326220448137e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 3.2008364889643696e-32,
+   "total_discard": 3.656844725471114e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.615766160525348e-31,
+   "total_discard": 1.1038863508830458e-28,
+   "max_bond": 2
+  }
+ ],
+ "0.275": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 7.137977751499876e-32,
+   "total_discard": 2.8517718936365035e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 3.655528483079562e-32,
+   "total_discard": 1.9046058109316854e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 3.4472628784381347e-32,
+   "total_discard": 2.1756670489209325e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.725524218966174e-32,
+   "total_discard": 2.2517045682515593e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 2.8422620972293154e-32,
+   "total_discard": 6.506866667666956e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 7.342717959386803e-32,
+   "total_discard": 4.092972443803745e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 2.0670866675785233e-32,
+   "total_discard": 5.313168488762779e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.3235286849843413e-31,
+   "total_discard": 9.35005527347458e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": 0.9999999999999999,
+   "central_discard": 2.731114446754103e-32,
+   "total_discard": 3.812943604429965e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 2.202908405540273e-31,
+   "total_discard": 6.925461971944416e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 3.921804101383471e-32,
+   "total_discard": 3.3545553262187e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 9.34750376876977e-32,
+   "total_discard": 4.1872814801142825e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 2.4995590144688134e-32,
+   "total_discard": 2.927897576322867e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.6306947396814828e-32,
+   "total_discard": 7.920431578467161e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.6864569873476784e-31,
+   "total_discard": 1.9745946380342805e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.300": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.0052405335086346e-31,
+   "total_discard": 6.707650134511951e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 4.1162634030452757e-32,
+   "total_discard": 3.052945174492364e-29,
+   "max_bond": 8
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.3078619536448465e-32,
+   "total_discard": 4.3850326668651544e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 2.4769519047250867e-32,
+   "total_discard": 5.220170441356372e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 9.93494774016865e-33,
+   "total_discard": 1.77484964607958e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 2.210679155930207e-32,
+   "total_discard": 2.3249454779549335e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 1.0420393442277362e-32,
+   "total_discard": 2.993819966820291e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 2.94911957269702e-32,
+   "total_discard": 4.5333329332676055e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.1464671592638492e-31,
+   "total_discard": 1.2078018098901774e-28,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 2.0,
+   "central_discard": 2.7468696639980205e-31,
+   "total_discard": 3.755911162853148e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.292478253147273e-32,
+   "total_discard": 2.783537315637342e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 8.189750164950018e-33,
+   "total_discard": 1.3282955830808206e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.660129884088594e-33,
+   "total_discard": 2.992770587625927e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.80602381667256e-32,
+   "total_discard": 1.1874765653932374e-28,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 5.995458767415366e-32,
+   "total_discard": 9.60219807890045e-29,
+   "max_bond": 4
+  }
+ ],
+ "0.325": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 4.7528483595580497e-32,
+   "total_discard": 4.689102770102486e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 4.0917803059403366e-32,
+   "total_discard": 1.152669564725647e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.8634999254545336e-32,
+   "total_discard": 3.867177965307246e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 2.5186873374234584e-32,
+   "total_discard": 6.942864412432798e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 3.86208348351503e-33,
+   "total_discard": 5.65840890977198e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 0.9999999999999999,
+   "central_discard": 2.7937167164895675e-32,
+   "total_discard": 1.6699647671994477e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.5849251624610649e-32,
+   "total_discard": 8.624603832005052e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 1.846587567346087e-31,
+   "total_discard": 1.8188502044047084e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 3.746623944205176e-32,
+   "total_discard": 4.055596688470383e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 1.0,
+   "central_discard": 1.719178210135449e-31,
+   "total_discard": 1.372305951917194e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.9783285934237935e-32,
+   "total_discard": 1.4669688620722066e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 1.3114656864126563e-32,
+   "total_discard": 1.1304794892079656e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 8.099978940109423e-33,
+   "total_discard": 3.14123318574639e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.3660095121331955e-31,
+   "total_discard": 1.0694194989797422e-28,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 6.670359059240208e-32,
+   "total_discard": 1.9071374904732535e-29,
+   "max_bond": 4
+  }
+ ],
+ "0.350": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.825259843365963e-32,
+   "total_discard": 1.5105308107980323e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.8127771937345832e-32,
+   "total_discard": 2.978249507470024e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 5.642671776534967e-32,
+   "total_discard": 1.177122838863845e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 6.3858386403450936e-31,
+   "total_discard": 3.716467812209913e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 4.138052063337562e-33,
+   "total_discard": 2.755987097851027e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 1.5127948254443775e-32,
+   "total_discard": 1.7819649720358808e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 4.2290951002199337e-32,
+   "total_discard": 2.1302946300417645e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.9198603507804464e-32,
+   "total_discard": 1.7870508411520036e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 3.8488725931273395e-32,
+   "total_discard": 7.908519028212147e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": 0.9999999999999999,
+   "central_discard": 1.941511992965512e-31,
+   "total_discard": 3.532059722270926e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 1.162621895930361e-32,
+   "total_discard": 1.0999394507302938e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 8.321907959151284e-33,
+   "total_discard": 2.5427924305644737e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.3863301210092145e-32,
+   "total_discard": 2.2361580545761452e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.8445792986743566e-31,
+   "total_discard": 1.4728683434255845e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 4.7679587315196e-32,
+   "total_discard": 1.0771194623042905e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.375": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 7.020184029644508e-33,
+   "total_discard": 2.855590284568548e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 8.256845774833284e-33,
+   "total_discard": 1.4873330752848122e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 6.429159879350082e-32,
+   "total_discard": 1.2732171671413756e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 8.999429135548113e-33,
+   "total_discard": 2.6112652624043493e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 8.979937311162144e-34,
+   "total_discard": 3.662035365028222e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 5.348603071751939e-33,
+   "total_discard": 1.3965543755906104e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 2.366169899848429e-32,
+   "total_discard": 1.0360111977022356e-28,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 5.72683999826851e-32,
+   "total_discard": 1.2301005379226302e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.8365424169557295e-32,
+   "total_discard": 1.2392872274425351e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 5.380451393549472e-32,
+   "total_discard": 1.7254395844663616e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.3806789158660653e-32,
+   "total_discard": 3.6919692642556926e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 0.9999999999999999,
+   "central_discard": 3.597651779762069e-32,
+   "total_discard": 9.00711704038045e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 5.941125977486288e-33,
+   "total_discard": 2.118910436980968e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 1.9181388676197764e-32,
+   "total_discard": 1.328073345594994e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 5.000816860447021e-32,
+   "total_discard": 1.0897946890801306e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.400": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.373202791299826e-32,
+   "total_discard": 1.1295016166202773e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 2.493377748403764e-32,
+   "total_discard": 2.4174026328641386e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 4.973759345607306e-32,
+   "total_discard": 9.340200369395558e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.1114861140750818e-32,
+   "total_discard": 9.373057420341347e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.0631594477018956e-32,
+   "total_discard": 1.3523444186383948e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 1.2197224654999027e-32,
+   "total_discard": 1.2312478541156174e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 4.091855251278411e-33,
+   "total_discard": 2.617199917134168e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 2.1325178559214965e-32,
+   "total_discard": 9.968764934154308e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 5.515101162345733e-32,
+   "total_discard": 1.3271401457465203e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 6.258058452726387e-32,
+   "total_discard": 8.481102474765252e-30,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 4.394825385541896e-32,
+   "total_discard": 1.7655352363984626e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 0.9999999999999999,
+   "central_discard": 4.5599018777756883e-32,
+   "total_discard": 1.4460795289556167e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 6.103543685175738e-33,
+   "total_discard": 8.749175167342136e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 7.013827612544835e-33,
+   "total_discard": 8.531872083432025e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.008588185103039e-32,
+   "total_discard": 1.2205952061165258e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.425": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.304016850720278e-32,
+   "total_discard": 2.1992915023908027e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 4.310376077294104e-32,
+   "total_discard": 6.853090521221552e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 3.6264015227425284e-32,
+   "total_discard": 1.1228549039650021e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.785287581191502e-31,
+   "total_discard": 1.1193281820846287e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.2720473106602958e-32,
+   "total_discard": 1.1498779837625991e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 7.430221270885324e-33,
+   "total_discard": 1.3234555594401916e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.414525171976589e-33,
+   "total_discard": 8.43396475470509e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 1.0157160552424031e-32,
+   "total_discard": 2.1315293009673417e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.7275073658001683e-32,
+   "total_discard": 9.666388021047724e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.146494061039458e-31,
+   "total_discard": 2.7505844298593044e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.2141951521978944e-32,
+   "total_discard": 1.0409452297776953e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 2.529441926832625e-32,
+   "total_discard": 2.026214883808199e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.8972711904027798e-32,
+   "total_discard": 9.84850825664492e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 4.3299156376558463e-33,
+   "total_discard": 8.357374146823121e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.0621465647711485e-32,
+   "total_discard": 8.224013447084071e-30,
+   "max_bond": 2
+  }
+ ],
+ "0.450": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.2532557906001316e-32,
+   "total_discard": 6.55116897395843e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 5.958974791737839e-33,
+   "total_discard": 6.1669287268381035e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.250121468279884e-32,
+   "total_discard": 7.806513123675759e-30,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.9643012335610796e-32,
+   "total_discard": 1.1406238673280748e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.2492153408833152e-32,
+   "total_discard": 1.125387961064389e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 3.3915204504531674e-32,
+   "total_discard": 1.1438650115541795e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.298142490401079e-33,
+   "total_discard": 9.447008082496534e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.6385188205915375e-32,
+   "total_discard": 7.04400781754035e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.5226378819646553e-32,
+   "total_discard": 7.231549606020276e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.721214763845486e-32,
+   "total_discard": 1.0956505387123816e-29,
+   "max_bond": 4
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.4819652488724758e-32,
+   "total_discard": 7.830946063505374e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 0.9999999999999999,
+   "central_discard": 5.172574789259277e-32,
+   "total_discard": 1.019921481943455e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 9.171803119130568e-33,
+   "total_discard": 8.554983918427091e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 2.744308350241386e-33,
+   "total_discard": 3.59311132054447e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.0737248178997843e-32,
+   "total_discard": 1.5138457265554364e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.475": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 5.811647085771008e-33,
+   "total_discard": 1.4361317962078794e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 6.97179051998963e-33,
+   "total_discard": 5.92953043194644e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.174021941829264e-31,
+   "total_discard": 7.309787515049244e-30,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 6.849060290608798e-33,
+   "total_discard": 6.88272976242762e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 8.600744846085573e-33,
+   "total_discard": 8.11736689395777e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.0896218256782153e-32,
+   "total_discard": 8.770645749819754e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.0588421071027827e-32,
+   "total_discard": 8.935722920794623e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 4.4498173039000796e-32,
+   "total_discard": 8.270037324035294e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 6.17694292377625e-32,
+   "total_discard": 8.887137120130932e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 3.5992069864092206e-32,
+   "total_discard": 8.561077642053094e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.3402193663297006e-31,
+   "total_discard": 1.203086792856808e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 2.919628959575039e-32,
+   "total_discard": 1.0353276371047614e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 7.469405590346944e-33,
+   "total_discard": 5.3701403083675446e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 1.0,
+   "central_discard": 5.016130349417307e-33,
+   "total_discard": 4.275841959677596e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.2663640144464728e-32,
+   "total_discard": 1.7035314773857043e-29,
+   "max_bond": 2
+  }
+ ],
+ "0.500": [
+  {
+   "seed": 0,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 8.298664103023188e-33,
+   "total_discard": 5.9703683368529234e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 7.153527192535586e-33,
+   "total_discard": 7.474108064104236e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 0,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 2.869749118220405e-32,
+   "total_discard": 7.8513263320614e-30,
+   "max_bond": 4
+  },
+  {
+   "seed": 1,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 1.588999226451743e-32,
+   "total_discard": 1.006650761688829e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 7.594786151523077e-33,
+   "total_discard": 7.770951632490273e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 1,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 1.278343723209677e-32,
+   "total_discard": 8.698073119134931e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 7.01746645579271e-33,
+   "total_discard": 4.120950440221192e-29,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 1.2451506112566942e-32,
+   "total_discard": 6.918269641084532e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 2,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 5.148383576863705e-32,
+   "total_discard": 5.237384228362938e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 4.718371064031935e-32,
+   "total_discard": 8.105291807142593e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 1,
+   "entropy": -0.0,
+   "central_discard": 4.124135685669914e-33,
+   "total_discard": 6.816376175423967e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 3,
+   "traj": 2,
+   "entropy": 1.0,
+   "central_discard": 1.9560038416704508e-33,
+   "total_discard": 6.79920339226755e-30,
+   "max_bond": 4
+  },
+  {
+   "seed": 4,
+   "traj": 0,
+   "entropy": -0.0,
+   "central_discard": 2.4300494589128773e-32,
+   "total_discard": 4.265085652723447e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 1,
+   "entropy": 0.9999999999999999,
+   "central_discard": 4.25621469814472e-33,
+   "total_discard": 7.376685694495883e-30,
+   "max_bond": 2
+  },
+  {
+   "seed": 4,
+   "traj": 2,
+   "entropy": -0.0,
+   "central_discard": 8.49535180949943e-33,
+   "total_discard": 6.635559705965335e-30,
+   "max_bond": 2
+  }
+ ]
+}

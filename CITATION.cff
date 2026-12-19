@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Matrix Product State Truncation Cost as a Probe of Measurement-Induced Entanglement Transitions in Monitored Qubit Chains"
+type: software
+authors:
+  - family-names: Chenchupradeep
+    given-names: Degala
+repository-code: "https://github.com/pradeepdegalaroyal/mps-truncation-cost-monitored-haar-circuits"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-19"
+keywords:
+  - matrix product states
+  - measurement-induced phase transition
+  - monitored quantum circuits
+  - classical simulability
+  - tensor networks

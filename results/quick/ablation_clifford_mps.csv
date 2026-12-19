@@ -1,0 +1,4 @@
+simulator,ensemble,n_sites,chi_cap,p,metric,mean,std,n_seeds,n_trajectories
+mps,clifford,8,8,0.0,central_discard,9.787360491067774e-33,9.00297306540809e-33,2,2
+mps,clifford,8,8,0.15,central_discard,6.208804206708228e-31,8.763270259970398e-31,2,2
+mps,clifford,8,8,0.3,central_discard,3.3119095779635133e-32,3.6269874881655063e-32,2,2

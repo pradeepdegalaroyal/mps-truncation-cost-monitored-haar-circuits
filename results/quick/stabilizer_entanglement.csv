@@ -1,0 +1,7 @@
+simulator,ensemble,n_sites,chi_cap,p,metric,mean,std,n_seeds,n_trajectories
+stabilizer,clifford,16,0,0.0,entropy,7.0,1.4142135623730951,2,2
+stabilizer,clifford,16,0,0.15,entropy,2.5,0.7071067811865476,2,2
+stabilizer,clifford,16,0,0.3,entropy,0.0,0.0,2,2
+stabilizer,clifford,32,0,0.0,entropy,13.5,2.1213203435596424,2,2
+stabilizer,clifford,32,0,0.15,entropy,2.5,2.1213203435596424,2,2
+stabilizer,clifford,32,0,0.3,entropy,0.0,0.0,2,2

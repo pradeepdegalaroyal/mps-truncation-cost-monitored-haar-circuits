@@ -1,0 +1,52 @@
+{
+  "title": "Monitored-circuit simulation and truncation-cost probe",
+  "direction": "TB",
+  "layers": [
+    {
+      "name": "Inputs",
+      "nodes": [
+        {"id": "n1", "label": "Sweep configuration", "kind": "rounded"},
+        {"id": "n2", "label": "Seeded circuit randomness", "kind": "rounded"}
+      ]
+    },
+    {
+      "name": "Runner",
+      "nodes": [
+        {"id": "n3", "label": "Resumable chunk runner", "kind": "rounded"}
+      ]
+    },
+    {
+      "name": "Simulators",
+      "nodes": [
+        {"id": "n4", "label": "Exact, MPS, stabiliser simulators", "kind": "rectangle"}
+      ]
+    },
+    {
+      "name": "Stores and checks",
+      "nodes": [
+        {"id": "n5", "label": "Chunk store (JSON)", "kind": "cylinder"},
+        {"id": "n6", "label": "Aggregation and crossings", "kind": "rounded"},
+        {"id": "n9", "label": "Validation checks", "kind": "rectangle"}
+      ]
+    },
+    {
+      "name": "Outputs",
+      "nodes": [
+        {"id": "n7", "label": "Tables and summary (CSV, JSON)", "kind": "document"},
+        {"id": "n8", "label": "Figures (PNG)", "kind": "document"}
+      ]
+    }
+  ],
+  "edges": [
+    {"from": "n1", "to": "n3", "label": "config"},
+    {"from": "n2", "to": "n3", "label": "randomness"},
+    {"from": "n2", "to": "n4", "label": "trajectories"},
+    {"from": "n3", "to": "n4", "label": "chunks"},
+    {"from": "n4", "to": "n5", "label": "records"},
+    {"from": "n4", "to": "n9", "label": "checks"},
+    {"from": "n5", "to": "n6", "label": "chunks"},
+    {"from": "n6", "to": "n7", "label": "tables"},
+    {"from": "n6", "to": "n8", "label": "figures"},
+    {"from": "n9", "to": "n7", "label": "checks"}
+  ]
+}

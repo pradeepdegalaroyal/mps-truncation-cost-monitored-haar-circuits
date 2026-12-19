@@ -1,0 +1,48 @@
+{
+  "preregistered_primary_comparison": "L=12 vs L=16 crossing of exact entropy and of MPS cost at chi=32; agreement tolerance 0.05 in p",
+  "exact_entanglement_crossing_12_16": {
+    "L_small": 6,
+    "L_large": 8,
+    "p_cross": 0.23712811555582514,
+    "ci95_low": 0.10199406486373125,
+    "ci95_high": 0.23712811555582514
+  },
+  "mps_cost_crossing_12_16_chi32": {
+    "chi_cap": 8,
+    "L_small": 8,
+    "L_large": 12,
+    "p_cross": NaN,
+    "ci95_low": 0.07036057757617856,
+    "ci95_high": 0.07036057757617856
+  },
+  "absolute_difference_in_p": NaN,
+  "agreement_within_tolerance": false,
+  "clifford_stabilizer_crossing_largest_pair": {
+    "L_small": 16,
+    "L_large": 32,
+    "p_cross": 0.15,
+    "ci95_low": 0.12272727272727273,
+    "ci95_high": 0.3
+  },
+  "validation": {
+    "trials": 18,
+    "max_abs_entropy_diff_exact_vs_mps_uncapped_bits": 3.552713678800501e-15,
+    "max_abs_entropy_diff_exact_vs_stabilizer_bits": 4.440892098500626e-16,
+    "max_total_discard_uncapped_mps": 8.620763754217309e-31,
+    "max_total_discard_mps_cap16_at_L8": 8.620763754217309e-31,
+    "config_note": "L=8 with bond cap 16 is exact because the largest half-chain Schmidt rank is 16"
+  },
+  "config": {
+    "p_grid": [
+      0.0,
+      0.15,
+      0.3
+    ],
+    "seeds": [
+      0,
+      1
+    ],
+    "trajectories_per_seed": 1,
+    "time_factor": 2
+  }
+}
